@@ -1,6 +1,12 @@
 # Advent of Code 2026
 
-It's the most wonderful time of the year, advent of code is back! I will be updating this repo each day (or there abouts) with the solutions and how I got to them. Happy Holidays!
+It's the most wonderful time of the year, Advent of Code is back! I'll be updating this repo each day (or thereabouts) with my solutions and a write-up of how I got to them. Happy Holidays!
+
+This year, the North Pole is having a rough time of it. Relentless storms have grounded the planes the elves rely on for supplies, and the stockrooms are running perilously low. If new parts don't arrive by 12th December, there won't be enough time to make all the presents, and Christmas will be in serious trouble.
+
+Thankfully, the elves have a backup plan. In a dusty, cobweb-strewn shed on the outskirts of the complex sits a giant Christmas train, and the old rail network it once ran on still reaches most of the important facilities nearby. While the elves rush about cleaning, organising and loading it for departure, it's become rather clear that I've been volunteered for the journey.
+
+So grab a mince pie, settle in, and let's see if we can get the elves their supplies in time! 🚂🎄
 
 ## Day 1
 
