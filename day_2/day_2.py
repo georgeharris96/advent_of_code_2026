@@ -1,6 +1,9 @@
 # Advent of code 2026 day 2
 from itertools import cycle
 from collections import Counter
+from pathlib import Path
+
+INPUT_PATH = Path(__file__).parent / "input.txt"
 
 
 def load_input(file_path: str, test: bool = False):
@@ -88,13 +91,13 @@ class Robot():
 
 
 def day_2_part_1():
-    robot_program = load_input("puzzle_inputs/day_2.txt", test=False)
+    robot_program = load_input(INPUT_PATH, test=False)
     robot = Robot(program=robot_program)
     print(f"The distance travelled over the program: {robot.run_program()}")
 
 
 def day_2_part_2():
-    robot_program = load_input("puzzle_inputs/day_2.txt", test=False)
+    robot_program = load_input(INPUT_PATH, test=False)
     robot = Robot(program=robot_program)
     print(f"The furtherest possible distance travelled: {robot.run_longest_program()}")
 

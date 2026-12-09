@@ -1,5 +1,9 @@
 # Advent of code 2026 day 1
 from collections import Counter
+from pathlib import Path
+
+INPUT_PATH = Path(__file__).parent / "input.txt"
+
 
 def load_input(file_path: str, test: bool = False) -> list:
     if test:
@@ -22,7 +26,7 @@ def find_n_least_common(id_numbers: list, n: int) -> list:
 
 
 def day_1_part_1() -> int:
-    id_numbers = load_input("puzzle_inputs/day_1.txt")
+    id_numbers = load_input(INPUT_PATH)
     most_common_id_numbers = find_n_most_common(id_numbers=id_numbers, n=3)
     final_answer = 1
     for number in most_common_id_numbers:
@@ -31,7 +35,7 @@ def day_1_part_1() -> int:
 
 
 def day_1_part_2():
-    id_numbers = load_input("puzzle_inputs/day_1.txt")
+    id_numbers = load_input(INPUT_PATH)
     least_common_id_numbers = find_n_least_common(id_numbers=id_numbers, n=3)
     final_answer = 1
     for number in least_common_id_numbers:
