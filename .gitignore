@@ -1,2 +1,9 @@
 # Advent of Code puzzle inputs (not to be shared)
 input.txt
+
+# Poetry / Python environment
+.venv/
+poetry.toml
+__pycache__/
+*.py[cod]
+dist/
