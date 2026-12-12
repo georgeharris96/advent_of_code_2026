@@ -52,6 +52,14 @@ def count_row_squares(p_values: list, tree_map: np.ndarray):
     return squares
 
 
+def get_all_tree_postions(tree_map: np.ndarray):
+    tree_positions = []
+    for i, row in enumerate(tree_map):
+        for j, value in enumerate(row):
+            if value == 1:
+                tree_positions.append((i, j))
+    return tree_positions
+
 def day_3_part_1():
     tree_map = load_input("day_3/input.txt", test=False)
     p_dict = calculate_p_for_all_rows(tree_map)
@@ -62,28 +70,22 @@ def day_3_part_1():
     print(f"There are {int(squares)} squares in the grid")
 
 
-def get_all_tree_postions(tree_map: np.ndarray):
-    tree_positions = []
-    for i, row in enumerate(tree_map):
-        for j, value in enumerate(row):
-            if value == 1:
-                tree_positions.append((i, j))
-    return tree_positions
+def day_3_part_2():
+    tree_map = load_input("day_3/input.txt", test=False)
+    tree_positions = get_all_tree_postions(tree_map)
+    squares = 0
+    for p in tree_positions:
+        for q in tree_positions:
+            if p == q:
+                continue
+            else:
+                delta_i = q[0]-p[0]
+                delta_j = q[1]-p[1]
+                r = (q[0]+delta_j, q[1]-delta_i)
+                s = (r[0]-delta_i, r[1]-delta_j)
+                if r in tree_positions and s in tree_positions:
+                    squares += 1
+    print(f"There are {int(squares/4)} squares in the grid")
 
-tree_map = load_input("day_3/input.txt", test=False)
-tree_positions = get_all_tree_postions(tree_map)
-squares = 0
-for p in tree_positions:
-    for q in tree_positions:
-        if p == q:
-            continue
-        else:
-            delta_i = q[0]-p[0]
-            delta_j = q[1]-p[1]
-            r = (q[0]+delta_j, q[1]-delta_i)
-            s = (r[0]-delta_i, r[1]-delta_j)
-            if r in tree_positions and s in tree_positions:
-                squares += 1
-
-print(squares/4)
-
+day_3_part_1()
+day_3_part_2()
