@@ -18,4 +18,5 @@ Each day lives in its own folder containing the solution, my puzzle input and a 
 | 2 | [day_2.py](day_2/day_2.py) | [day_2_solution_write_up.md](day_2/day_2_solution_write_up.md) |
 | 3 | [day_3.py](day_3/day_3.py) | [day_3_solution_write_up.md](day_3/day_3_solution_write_up.md) |
 | 4 | [day_4.py](day_4/day_4.py) | [day_4_solution_write_up.md](day_4/day_4_solution_write_up.md) |
-| 5 | [day_5.py](day_5/day_5.py) | [day_4_solution_write_up.md](day_5/day_5_solution_write_up.md) |
+| 5 | [day_5.py](day_5/day_5.py) | [day_5_solution_write_up.md](day_5/day_5_solution_write_up.md) |
+| 6 | [day_6.py](day_6/day_6.py) | [day_6_solution_write_up.md](day_6/day_6_solution_write_up.md) |

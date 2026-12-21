@@ -1,4 +1,4 @@
-# Advent of code 2026 day 2
+# Advent of code 2026 day 4
 
 
 def load_input(file_path: str, test: bool = False) ->list[str]:
