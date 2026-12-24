@@ -20,3 +20,4 @@ Each day lives in its own folder containing the solution, my puzzle input and a 
 | 4 | [day_4.py](day_4/day_4.py) | [day_4_solution_write_up.md](day_4/day_4_solution_write_up.md) |
 | 5 | [day_5.py](day_5/day_5.py) | [day_5_solution_write_up.md](day_5/day_5_solution_write_up.md) |
 | 6 | [day_6.py](day_6/day_6.py) | [day_6_solution_write_up.md](day_6/day_6_solution_write_up.md) |
+| 7 | [day_7.py](day_7/day_7.py) | [day_7_solution_write_up.md](day_7/day_7_solution_write_up.md) |
